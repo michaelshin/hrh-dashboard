@@ -1,0 +1,1939 @@
+{
+ "generated": "2026-12-05T12:22",
+ "periods": {
+  "hrh": 7,
+  "jlfb": 7
+ },
+ "through": {
+  "hrh": "2026-12-04",
+  "jlfb": "2026-12-04"
+ },
+ "partial": {
+  "hrh": false,
+  "jlfb": false
+ },
+ "projections": {
+  "source": "https://hashtagbasketball.com/import-v4/fantasy-basketball-projections",
+  "duration": "blend14",
+  "positions": "fantrax",
+  "show": "900",
+  "rows": 492,
+  "fetched": "2026-12-05T12:10:49"
+ },
+ "scoreboards": [
+  {
+   "league": "hrh",
+   "name": "High-Roller Hoops",
+   "period": 7,
+   "team": "Ankle Breakers",
+   "matchups": [
+    {
+     "opponent": "Horses in the Back",
+     "record": "2-7-0",
+     "record_them": "7-2-0",
+     "games": 16,
+     "games_them": 25,
+     "categories": [
+      {
+       "category": "FG%",
+       "you": ".415",
+       "them": ".481",
+       "result": "LOSS"
+      },
+      {
+       "category": "3PTM",
+       "you": "32",
+       "them": "59",
+       "result": "LOSS"
+      },
+      {
+       "category": "FT%",
+       "you": ".897",
+       "them": ".871",
+       "result": "WIN"
+      },
+      {
+       "category": "PTS",
+       "you": "292",
+       "them": "418",
+       "result": "LOSS"
+      },
+      {
+       "category": "REB",
+       "you": "68",
+       "them": "150",
+       "result": "LOSS"
+      },
+      {
+       "category": "AST",
+       "you": "53",
+       "them": "83",
+       "result": "LOSS"
+      },
+      {
+       "category": "ST",
+       "you": "14",
+       "them": "28",
+       "result": "LOSS"
+      },
+      {
+       "category": "BLK",
+       "you": "4",
+       "them": "15",
+       "result": "LOSS"
+      },
+      {
+       "category": "TO",
+       "you": "26",
+       "them": "67",
+       "result": "WIN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "jlfb",
+   "name": "JLFB Bowl",
+   "period": 7,
+   "team": "micpuc6",
+   "matchups": [
+    {
+     "opponent": "FantasyISO",
+     "record": "2-7-0",
+     "record_them": "7-2-0",
+     "games": 17,
+     "games_them": 18,
+     "categories": [
+      {
+       "category": "FG%",
+       "you": ".425",
+       "them": ".477",
+       "result": "LOSS"
+      },
+      {
+       "category": "3PTM",
+       "you": "39",
+       "them": "35",
+       "result": "WIN"
+      },
+      {
+       "category": "FT%",
+       "you": ".824",
+       "them": ".896",
+       "result": "LOSS"
+      },
+      {
+       "category": "PTS",
+       "you": "321",
+       "them": "348",
+       "result": "LOSS"
+      },
+      {
+       "category": "REB",
+       "you": "94",
+       "them": "111",
+       "result": "LOSS"
+      },
+      {
+       "category": "AST",
+       "you": "55",
+       "them": "80",
+       "result": "LOSS"
+      },
+      {
+       "category": "ST",
+       "you": "27",
+       "them": "19",
+       "result": "WIN"
+      },
+      {
+       "category": "BLK",
+       "you": "5",
+       "them": "16",
+       "result": "LOSS"
+      },
+      {
+       "category": "TO",
+       "you": "36",
+       "them": "33",
+       "result": "LOSS"
+      }
+     ]
+    },
+    {
+     "opponent": "unc00kedfoam",
+     "record": "3-6-0",
+     "record_them": "6-3-0",
+     "games": 17,
+     "games_them": 22,
+     "categories": [
+      {
+       "category": "FG%",
+       "you": ".425",
+       "them": ".440",
+       "result": "LOSS"
+      },
+      {
+       "category": "3PTM",
+       "you": "39",
+       "them": "34",
+       "result": "WIN"
+      },
+      {
+       "category": "FT%",
+       "you": ".824",
+       "them": ".838",
+       "result": "LOSS"
+      },
+      {
+       "category": "PTS",
+       "you": "321",
+       "them": "341",
+       "result": "LOSS"
+      },
+      {
+       "category": "REB",
+       "you": "94",
+       "them": "117",
+       "result": "LOSS"
+      },
+      {
+       "category": "AST",
+       "you": "55",
+       "them": "100",
+       "result": "LOSS"
+      },
+      {
+       "category": "ST",
+       "you": "27",
+       "them": "25",
+       "result": "WIN"
+      },
+      {
+       "category": "BLK",
+       "you": "5",
+       "them": "14",
+       "result": "LOSS"
+      },
+      {
+       "category": "TO",
+       "you": "36",
+       "them": "45",
+       "result": "WIN"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "p_win": {
+  "hrh": [
+   0.20800000000000002
+  ],
+  "jlfb": [
+   0.045,
+   0.753
+  ]
+ },
+ "matchups": {
+  "hrh": {
+   "Horses in the Back": {
+    "p_win": 0.20800000000000002,
+    "mean_wins": 3.69,
+    "categories": [
+     {
+      "cat": "FG%",
+      "you": 0.436,
+      "them": 0.489,
+      "p_win": 0.091,
+      "leader": "them"
+     },
+     {
+      "cat": "FT%",
+      "you": 0.9,
+      "them": 0.86,
+      "p_win": 0.688,
+      "leader": "you"
+     },
+     {
+      "cat": "3PM",
+      "you": 82.7,
+      "them": 82.6,
+      "p_win": 0.504,
+      "leader": "you"
+     },
+     {
+      "cat": "PTS",
+      "you": 660.7,
+      "them": 633.0,
+      "p_win": 0.758,
+      "leader": "you"
+     },
+     {
+      "cat": "REB",
+      "you": 148.7,
+      "them": 235.4,
+      "p_win": 0.0,
+      "leader": "them"
+     },
+     {
+      "cat": "AST",
+      "you": 139.0,
+      "them": 136.0,
+      "p_win": 0.615,
+      "leader": "you"
+     },
+     {
+      "cat": "STL",
+      "you": 35.3,
+      "them": 39.5,
+      "p_win": 0.032,
+      "leader": "them"
+     },
+     {
+      "cat": "BLK",
+      "you": 10.9,
+      "them": 22.1,
+      "p_win": 0.0,
+      "leader": "them"
+     },
+     {
+      "cat": "TO",
+      "you": 65.4,
+      "them": 93.0,
+      "p_win": 1.0,
+      "leader": "you"
+     }
+    ]
+   }
+  },
+  "jlfb": {
+   "FantasyISO": {
+    "p_win": 0.045,
+    "mean_wins": 3.23,
+    "categories": [
+     {
+      "cat": "FG%",
+      "you": 0.445,
+      "them": 0.492,
+      "p_win": 0.11199999999999999,
+      "leader": "them"
+     },
+     {
+      "cat": "FT%",
+      "you": 0.777,
+      "them": 0.856,
+      "p_win": 0.131,
+      "leader": "them"
+     },
+     {
+      "cat": "3PM",
+      "you": 77.5,
+      "them": 63.3,
+      "p_win": 1.0,
+      "leader": "you"
+     },
+     {
+      "cat": "PTS",
+      "you": 704.9,
+      "them": 667.5,
+      "p_win": 0.828,
+      "leader": "you"
+     },
+     {
+      "cat": "REB",
+      "you": 230.5,
+      "them": 247.9,
+      "p_win": 0.12300000000000001,
+      "leader": "them"
+     },
+     {
+      "cat": "AST",
+      "you": 128.0,
+      "them": 142.9,
+      "p_win": 0.035,
+      "leader": "them"
+     },
+     {
+      "cat": "STL",
+      "you": 53.9,
+      "them": 43.3,
+      "p_win": 1.0,
+      "leader": "you"
+     },
+     {
+      "cat": "BLK",
+      "you": 27.0,
+      "them": 41.0,
+      "p_win": 0.0,
+      "leader": "them"
+     },
+     {
+      "cat": "TO",
+      "you": 81.5,
+      "them": 69.2,
+      "p_win": 0.005,
+      "leader": "them"
+     }
+    ]
+   },
+   "unc00kedfoam": {
+    "p_win": 0.753,
+    "mean_wins": 5.13,
+    "categories": [
+     {
+      "cat": "FG%",
+      "you": 0.445,
+      "them": 0.465,
+      "p_win": 0.292,
+      "leader": "them"
+     },
+     {
+      "cat": "FT%",
+      "you": 0.777,
+      "them": 0.832,
+      "p_win": 0.212,
+      "leader": "them"
+     },
+     {
+      "cat": "3PM",
+      "you": 77.5,
+      "them": 65.4,
+      "p_win": 0.998,
+      "leader": "you"
+     },
+     {
+      "cat": "PTS",
+      "you": 704.9,
+      "them": 634.5,
+      "p_win": 0.968,
+      "leader": "you"
+     },
+     {
+      "cat": "REB",
+      "you": 230.5,
+      "them": 225.1,
+      "p_win": 0.652,
+      "leader": "you"
+     },
+     {
+      "cat": "AST",
+      "you": 128.0,
+      "them": 162.9,
+      "p_win": 0.0,
+      "leader": "them"
+     },
+     {
+      "cat": "STL",
+      "you": 53.9,
+      "them": 45.7,
+      "p_win": 0.9990000000000001,
+      "leader": "you"
+     },
+     {
+      "cat": "BLK",
+      "you": 27.0,
+      "them": 24.9,
+      "p_win": 0.843,
+      "leader": "you"
+     },
+     {
+      "cat": "TO",
+      "you": 81.5,
+      "them": 77.3,
+      "p_win": 0.16899999999999998,
+      "leader": "them"
+     }
+    ]
+   }
+  }
+ },
+ "caps": {
+  "hrh": {
+   "used": 16,
+   "cap": 35,
+   "problems": []
+  },
+  "jlfb": {
+   "used": 17,
+   "cap": 40,
+   "problems": []
+  }
+ },
+ "lineups": {
+  "hrh": {
+   "days": [
+    {
+     "day": "2026-12-05",
+     "slots": "SG Derrick White"
+    },
+    {
+     "day": "2026-12-06",
+     "slots": "PG Darius Garland, SF Franz Wagner"
+    },
+    {
+     "day": "2026-12-07",
+     "slots": "SG Buddy Hield, G Coby White, PF Trey Murphy III"
+    },
+    {
+     "day": "2026-12-10",
+     "slots": "SG Coby White, SF Franz Wagner, F Trey Murphy III, Flx1 Buddy Hield, Flx2 Darius Garland"
+    },
+    {
+     "day": "2026-12-12",
+     "slots": "G Coby White, PF Franz Wagner, F Nickeil Alexander-Walker, Flx1 Tyrese Maxey"
+    },
+    {
+     "day": "2026-12-13",
+     "slots": "G Darius Garland, PF Trey Murphy III, Flx1 Derrick White, Flx2 Buddy Hield"
+    }
+   ],
+   "banked": 16,
+   "remaining": 19,
+   "remaining_cap": 19
+  },
+  "jlfb": {
+   "days": [
+    {
+     "day": "2026-12-06",
+     "slots": "F Peyton Watson, Flx1 Aday Mara, Flx3 Kyshawn George, Flx5 Donovan Mitchell"
+    },
+    {
+     "day": "2026-12-07",
+     "slots": "G Trey Murphy III, Flx2 Naz Reid, Flx3 Derik Queen"
+    },
+    {
+     "day": "2026-12-10",
+     "slots": "G Kyshawn George, G2 Donovan Mitchell, F Trey Murphy III, C Aday Mara, Flx1 Derik Queen, Flx2 Peyton Watson, Flx5 Naz Reid"
+    },
+    {
+     "day": "2026-12-12",
+     "slots": "F2 Kyshawn George, C Naz Reid, Flx1 Tyrese Maxey, Flx2 Donovan Mitchell, Flx4 Peyton Watson"
+    },
+    {
+     "day": "2026-12-13",
+     "slots": "G Trey Murphy III, F2 Allen Graves, C Derik Queen, Flx4 Aday Mara"
+    }
+   ],
+   "banked": 17,
+   "remaining": 23,
+   "remaining_cap": 23
+  }
+ },
+ "injuries": {
+  "hrh": {
+   "league": "hrh",
+   "name": "High-Roller Hoops",
+   "team": "Ankle Breakers",
+   "period": 7,
+   "teams": [
+    "And-One",
+    "Ankle Breakers",
+    "Chaewon Stan",
+    "Exciting whites",
+    "HezBallah",
+    "Horses in the Back",
+    "Hugh Jass",
+    "LaBerhe Ball",
+    "Old Age Security",
+    "spidaman"
+   ],
+   "rows": [
+    {
+     "team": "Ankle Breakers",
+     "player": "Evan Mobley",
+     "status": "Out",
+     "note": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+     "mine": true,
+     "opponent": false
+    },
+    {
+     "team": "And-One",
+     "player": "Zach LaVine",
+     "status": "Out",
+     "note": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "And-One",
+     "player": "Paolo Banchero",
+     "status": "Out",
+     "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Chaewon Stan",
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Exciting whites",
+     "player": "RJ Barrett",
+     "status": "Out",
+     "note": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "HezBallah",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "HezBallah",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "HezBallah",
+     "player": "Jaylen Brown",
+     "status": "Out",
+     "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "HezBallah",
+     "player": "Norman Powell",
+     "status": "Out",
+     "note": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "HezBallah",
+     "player": "Caleb Wilson",
+     "status": "Out",
+     "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Horses in the Back",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "LaBerhe Ball",
+     "player": "LaMelo Ball",
+     "status": "Out",
+     "note": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "LaBerhe Ball",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "LaBerhe Ball",
+     "player": "Tyrese Haliburton",
+     "status": "Out",
+     "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Old Age Security",
+     "player": "Stephen Curry",
+     "status": "Out",
+     "note": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "spidaman",
+     "player": "Dejounte Murray",
+     "status": "Out",
+     "note": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Ankle Breakers",
+     "player": "Darius Garland",
+     "status": "Day-To-Day",
+     "note": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+     "mine": true,
+     "opponent": false
+    },
+    {
+     "team": "And-One",
+     "player": "Karl-Anthony Towns",
+     "status": "Day-To-Day",
+     "note": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "And-One",
+     "player": "Ajay Mitchell",
+     "status": "Day-To-Day",
+     "note": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Exciting whites",
+     "player": "Scottie Barnes",
+     "status": "Day-To-Day",
+     "note": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Exciting whites",
+     "player": "Rui Hachimura",
+     "status": "Day-To-Day",
+     "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Horses in the Back",
+     "player": "Collin Murray-Boyles",
+     "status": "Day-To-Day",
+     "note": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "Horses in the Back",
+     "player": "Pelle Larsson",
+     "status": "Day-To-Day",
+     "note": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "Horses in the Back",
+     "player": "Matisse Thybulle",
+     "status": "Day-To-Day",
+     "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "Hugh Jass",
+     "player": "Rudy Gobert",
+     "status": "Day-To-Day",
+     "note": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "LaBerhe Ball",
+     "player": "Jrue Holiday",
+     "status": "Day-To-Day",
+     "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Old Age Security",
+     "player": "Brandon Ingram",
+     "status": "Day-To-Day",
+     "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "spidaman",
+     "player": "Immanuel Quickley",
+     "status": "Day-To-Day",
+     "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+     "mine": false,
+     "opponent": false
+    }
+   ]
+  },
+  "jlfb": {
+   "league": "jlfb",
+   "name": "JLFB Bowl",
+   "team": "micpuc6",
+   "period": 7,
+   "teams": [
+    "Black Swoosh",
+    "Bosstrich",
+    "Brick Squad",
+    "Cam56",
+    "FantasyISO",
+    "Gala",
+    "Neifator",
+    "Tuskanak Lobos",
+    "bowlTeam8",
+    "micpuc6",
+    "unc00kedfoam",
+    "venomenom937"
+   ],
+   "rows": [
+    {
+     "team": "micpuc6",
+     "player": "Myles Turner",
+     "status": "Out",
+     "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+     "mine": true,
+     "opponent": false
+    },
+    {
+     "team": "Bosstrich",
+     "player": "Kon Knueppel",
+     "status": "Out",
+     "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "CJ McCollum",
+     "status": "Out",
+     "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "Dejounte Murray",
+     "status": "Out",
+     "note": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "Mark Williams",
+     "status": "Out",
+     "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "Tyrese Haliburton",
+     "status": "Out",
+     "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "Donte DiVincenzo",
+     "status": "Out",
+     "note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Cam56",
+     "player": "Paolo Banchero",
+     "status": "Out",
+     "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Cam56",
+     "player": "LaMelo Ball",
+     "status": "Out",
+     "note": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Tobias Harris",
+     "status": "Out",
+     "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Kasparas Jakucionis",
+     "status": "Out",
+     "note": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Lauri Markkanen",
+     "status": "Out",
+     "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Yanic Konan Niederhauser",
+     "status": "Out",
+     "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "Gala",
+     "player": "Stephen Curry",
+     "status": "Out",
+     "note": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Gala",
+     "player": "Chet Holmgren",
+     "status": "Out",
+     "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Neifator",
+     "player": "Caleb Wilson",
+     "status": "Out",
+     "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Neifator",
+     "player": "Jaylen Brown",
+     "status": "Out",
+     "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Neifator",
+     "player": "Dennis Schroder",
+     "status": "Out",
+     "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Neifator",
+     "player": "RJ Barrett",
+     "status": "Out",
+     "note": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Tuskanak Lobos",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Tuskanak Lobos",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Tuskanak Lobos",
+     "player": "Zach LaVine",
+     "status": "Out",
+     "note": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Tuskanak Lobos",
+     "player": "Anthony Edwards",
+     "status": "Out",
+     "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "bowlTeam8",
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "bowlTeam8",
+     "player": "Caleb Martin",
+     "status": "Out",
+     "note": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "bowlTeam8",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "bowlTeam8",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "unc00kedfoam",
+     "player": "Evan Mobley",
+     "status": "Out",
+     "note": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "venomenom937",
+     "player": "Norman Powell",
+     "status": "Out",
+     "note": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "venomenom937",
+     "player": "Jaylin Williams",
+     "status": "Out",
+     "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "micpuc6",
+     "player": "Herbert Jones",
+     "status": "Day-To-Day",
+     "note": "Jones (knee) is out for Wednesday's game against the Lakers.",
+     "mine": true,
+     "opponent": false
+    },
+    {
+     "team": "Black Swoosh",
+     "player": "Scottie Barnes",
+     "status": "Day-To-Day",
+     "note": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Black Swoosh",
+     "player": "Rui Hachimura",
+     "status": "Day-To-Day",
+     "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Bosstrich",
+     "player": "Immanuel Quickley",
+     "status": "Day-To-Day",
+     "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Brick Squad",
+     "player": "Jalen Green",
+     "status": "Day-To-Day",
+     "note": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Ajay Mitchell",
+     "status": "Day-To-Day",
+     "note": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Darius Garland",
+     "status": "Day-To-Day",
+     "note": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Matisse Thybulle",
+     "status": "Day-To-Day",
+     "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Pelle Larsson",
+     "status": "Day-To-Day",
+     "note": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "FantasyISO",
+     "player": "Collin Murray-Boyles",
+     "status": "Day-To-Day",
+     "note": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+     "mine": false,
+     "opponent": true
+    },
+    {
+     "team": "Neifator",
+     "player": "Rudy Gobert",
+     "status": "Day-To-Day",
+     "note": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "Tuskanak Lobos",
+     "player": "Karl-Anthony Towns",
+     "status": "Day-To-Day",
+     "note": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "bowlTeam8",
+     "player": "Brandon Ingram",
+     "status": "Day-To-Day",
+     "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+     "mine": false,
+     "opponent": false
+    },
+    {
+     "team": "venomenom937",
+     "player": "Jrue Holiday",
+     "status": "Day-To-Day",
+     "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+     "mine": false,
+     "opponent": false
+    }
+   ]
+  }
+ },
+ "standings": {
+  "hrh": {
+   "league": "hrh",
+   "teams": 10,
+   "cut": 4,
+   "pool": 6,
+   "me": "Ankle Breakers",
+   "my_rank": 7,
+   "rows": [
+    {
+     "rank": 1,
+     "team": "LaBerhe Ball",
+     "record": "4-1-1",
+     "pct": 0.75,
+     "gb": 0.0
+    },
+    {
+     "rank": 2,
+     "team": "HezBallah",
+     "record": "4-1-1",
+     "pct": 0.75,
+     "gb": 0.0
+    },
+    {
+     "rank": 3,
+     "team": "Hugh Jass",
+     "record": "4-2-0",
+     "pct": 0.667,
+     "gb": 0.5
+    },
+    {
+     "rank": 3,
+     "team": "spidaman",
+     "record": "4-2-0",
+     "pct": 0.667,
+     "gb": 0.5
+    },
+    {
+     "rank": 5,
+     "team": "Chaewon Stan",
+     "record": "3-3-0",
+     "pct": 0.5,
+     "gb": 1.5
+    },
+    {
+     "rank": 6,
+     "team": "Old Age Security",
+     "record": "3-3-0",
+     "pct": 0.5,
+     "gb": 1.5
+    },
+    {
+     "rank": 7,
+     "team": "Ankle Breakers",
+     "record": "3-3-0",
+     "pct": 0.5,
+     "gb": 1.5
+    },
+    {
+     "rank": 8,
+     "team": "Horses in the Back",
+     "record": "2-4-0",
+     "pct": 0.333,
+     "gb": 2.5
+    },
+    {
+     "rank": 9,
+     "team": "And-One",
+     "record": "2-4-0",
+     "pct": 0.333,
+     "gb": 2.5
+    },
+    {
+     "rank": 10,
+     "team": "Exciting whites",
+     "record": "0-6-0",
+     "pct": 0.0,
+     "gb": 4.5
+    }
+   ]
+  },
+  "jlfb": {
+   "league": "jlfb",
+   "teams": 96,
+   "cut": 24,
+   "pool": 0,
+   "me": "micpuc6",
+   "my_rank": 69,
+   "rows": [
+    {
+     "rank": 1,
+     "team": "kbw612",
+     "record": "74-34-0",
+     "pct": 0.685,
+     "gb": 0.0
+    },
+    {
+     "rank": 2,
+     "team": "nacuamatata10",
+     "record": "72-34-2",
+     "pct": 0.676,
+     "gb": 1.0
+    },
+    {
+     "rank": 3,
+     "team": "The Wizards of Oz",
+     "record": "70-34-4",
+     "pct": 0.667,
+     "gb": 2.0
+    },
+    {
+     "rank": 4,
+     "team": "CUCKOOKACHA",
+     "record": "66-41-1",
+     "pct": 0.616,
+     "gb": 7.5
+    },
+    {
+     "rank": 5,
+     "team": "antswong",
+     "record": "65-42-1",
+     "pct": 0.606,
+     "gb": 8.5
+    },
+    {
+     "rank": 6,
+     "team": "figure_eight",
+     "record": "62-41-5",
+     "pct": 0.597,
+     "gb": 9.5
+    },
+    {
+     "rank": 7,
+     "team": "jell8738",
+     "record": "63-43-2",
+     "pct": 0.593,
+     "gb": 10.0
+    },
+    {
+     "rank": 7,
+     "team": "yotamrab8565",
+     "record": "63-43-2",
+     "pct": 0.593,
+     "gb": 10.0
+    },
+    {
+     "rank": 9,
+     "team": "@ShamsCharania",
+     "record": "63-44-1",
+     "pct": 0.588,
+     "gb": 10.5
+    },
+    {
+     "rank": 9,
+     "team": "Edey Like Sunday Morning",
+     "record": "63-44-1",
+     "pct": 0.588,
+     "gb": 10.5
+    },
+    {
+     "rank": 11,
+     "team": "FantasyISO",
+     "record": "62-45-1",
+     "pct": 0.579,
+     "gb": 11.5
+    },
+    {
+     "rank": 12,
+     "team": "tcam1878",
+     "record": "61-44-3",
+     "pct": 0.579,
+     "gb": 11.5
+    },
+    {
+     "rank": 12,
+     "team": "Wemby 51",
+     "record": "61-44-3",
+     "pct": 0.579,
+     "gb": 11.5
+    },
+    {
+     "rank": 14,
+     "team": "Channel 4 New Team",
+     "record": "62-46-0",
+     "pct": 0.574,
+     "gb": 12.0
+    },
+    {
+     "rank": 14,
+     "team": "The Big Bam Theory > lawyersaretops",
+     "record": "62-46-0",
+     "pct": 0.574,
+     "gb": 12.0
+    },
+    {
+     "rank": 16,
+     "team": "justinofnixa",
+     "record": "61-45-2",
+     "pct": 0.574,
+     "gb": 12.0
+    },
+    {
+     "rank": 17,
+     "team": "funkyfrenky",
+     "record": "61-46-1",
+     "pct": 0.569,
+     "gb": 12.5
+    },
+    {
+     "rank": 17,
+     "team": "Plant guy Gets Paid",
+     "record": "61-46-1",
+     "pct": 0.569,
+     "gb": 12.5
+    },
+    {
+     "rank": 19,
+     "team": "I'mBerning",
+     "record": "60-46-2",
+     "pct": 0.565,
+     "gb": 13.0
+    },
+    {
+     "rank": 19,
+     "team": "nikogucci",
+     "record": "60-46-2",
+     "pct": 0.565,
+     "gb": 13.0
+    },
+    {
+     "rank": 21,
+     "team": "bowlTeam8",
+     "record": "60-47-1",
+     "pct": 0.56,
+     "gb": 13.5
+    },
+    {
+     "rank": 22,
+     "team": "b4100552",
+     "record": "59-46-3",
+     "pct": 0.56,
+     "gb": 13.5
+    },
+    {
+     "rank": 23,
+     "team": "Tahini",
+     "record": "59-47-2",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 24,
+     "team": "tomer17275471",
+     "record": "58-46-4",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 25,
+     "team": "Legendary Blokes",
+     "record": "60-48-0",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 26,
+     "team": "Baltimore Bullets",
+     "record": "59-47-2",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 26,
+     "team": "DU30",
+     "record": "59-47-2",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 26,
+     "team": "Neifator",
+     "record": "59-47-2",
+     "pct": 0.556,
+     "gb": 14.0
+    },
+    {
+     "rank": 29,
+     "team": "Black Swoosh",
+     "record": "58-48-2",
+     "pct": 0.546,
+     "gb": 15.0
+    },
+    {
+     "rank": 30,
+     "team": "Tuskanak Lobos",
+     "record": "57-48-3",
+     "pct": 0.542,
+     "gb": 15.5
+    },
+    {
+     "rank": 31,
+     "team": "ESTONIA",
+     "record": "58-50-0",
+     "pct": 0.537,
+     "gb": 16.0
+    },
+    {
+     "rank": 32,
+     "team": "FT",
+     "record": "56-49-3",
+     "pct": 0.532,
+     "gb": 16.5
+    },
+    {
+     "rank": 33,
+     "team": "Ant Edwards Waiting Room",
+     "record": "57-50-1",
+     "pct": 0.532,
+     "gb": 16.5
+    },
+    {
+     "rank": 33,
+     "team": "unc00kedfoam",
+     "record": "57-50-1",
+     "pct": 0.532,
+     "gb": 16.5
+    },
+    {
+     "rank": 35,
+     "team": "DGately",
+     "record": "56-49-3",
+     "pct": 0.532,
+     "gb": 16.5
+    },
+    {
+     "rank": 36,
+     "team": "Dark Knights",
+     "record": "56-50-2",
+     "pct": 0.528,
+     "gb": 17.0
+    },
+    {
+     "rank": 37,
+     "team": "odheelora",
+     "record": "54-48-6",
+     "pct": 0.528,
+     "gb": 17.0
+    },
+    {
+     "rank": 38,
+     "team": "In Embiid We Trust",
+     "record": "56-51-1",
+     "pct": 0.523,
+     "gb": 17.5
+    },
+    {
+     "rank": 39,
+     "team": "Koumpo Nation",
+     "record": "55-50-3",
+     "pct": 0.523,
+     "gb": 17.5
+    },
+    {
+     "rank": 40,
+     "team": "Heisenball",
+     "record": "56-52-0",
+     "pct": 0.519,
+     "gb": 18.0
+    },
+    {
+     "rank": 41,
+     "team": "The GUARDians",
+     "record": "54-51-3",
+     "pct": 0.514,
+     "gb": 18.5
+    },
+    {
+     "rank": 42,
+     "team": "Seaport Celtics JLFB9C3RR3.0 Tatum",
+     "record": "55-53-0",
+     "pct": 0.509,
+     "gb": 19.0
+    },
+    {
+     "rank": 43,
+     "team": "idkman",
+     "record": "55-53-0",
+     "pct": 0.509,
+     "gb": 19.0
+    },
+    {
+     "rank": 43,
+     "team": "Ivanstein",
+     "record": "55-53-0",
+     "pct": 0.509,
+     "gb": 19.0
+    },
+    {
+     "rank": 43,
+     "team": "novathewitcher",
+     "record": "55-53-0",
+     "pct": 0.509,
+     "gb": 19.0
+    },
+    {
+     "rank": 46,
+     "team": "masotheaussie",
+     "record": "54-53-1",
+     "pct": 0.505,
+     "gb": 19.5
+    },
+    {
+     "rank": 47,
+     "team": "dantay",
+     "record": "53-52-3",
+     "pct": 0.505,
+     "gb": 19.5
+    },
+    {
+     "rank": 47,
+     "team": "Gala",
+     "record": "53-52-3",
+     "pct": 0.505,
+     "gb": 19.5
+    },
+    {
+     "rank": 49,
+     "team": "Bedex",
+     "record": "53-53-2",
+     "pct": 0.5,
+     "gb": 20.0
+    },
+    {
+     "rank": 50,
+     "team": "tancokralj",
+     "record": "52-52-4",
+     "pct": 0.5,
+     "gb": 20.0
+    },
+    {
+     "rank": 51,
+     "team": "desTROYed",
+     "record": "52-53-3",
+     "pct": 0.495,
+     "gb": 20.5
+    },
+    {
+     "rank": 51,
+     "team": "thebigreeks",
+     "record": "52-53-3",
+     "pct": 0.495,
+     "gb": 20.5
+    },
+    {
+     "rank": 53,
+     "team": "Process",
+     "record": "53-55-0",
+     "pct": 0.491,
+     "gb": 21.0
+    },
+    {
+     "rank": 54,
+     "team": "ravnasty",
+     "record": "52-54-2",
+     "pct": 0.491,
+     "gb": 21.0
+    },
+    {
+     "rank": 55,
+     "team": "\u00d0\u009c\u00d0\u00b8\u00d1\u0081\u00d1\u0082\u00d0\u00b5\u00d1\u0080 \u00d0\u009f\u00d0\u00b5\u00d0\u00bd\u00d0\u00b8\u00d1\u0081",
+     "record": "52-55-1",
+     "pct": 0.486,
+     "gb": 21.5
+    },
+    {
+     "rank": 56,
+     "team": "Bright Skins",
+     "record": "51-54-3",
+     "pct": 0.486,
+     "gb": 21.5
+    },
+    {
+     "rank": 57,
+     "team": "ProudPapaPlays",
+     "record": "52-56-0",
+     "pct": 0.481,
+     "gb": 22.0
+    },
+    {
+     "rank": 58,
+     "team": "Oceanman",
+     "record": "51-55-2",
+     "pct": 0.481,
+     "gb": 22.0
+    },
+    {
+     "rank": 59,
+     "team": "Jaylen Brown-eye Fake Intellectual",
+     "record": "51-56-1",
+     "pct": 0.477,
+     "gb": 22.5
+    },
+    {
+     "rank": 60,
+     "team": "just_joking",
+     "record": "50-55-3",
+     "pct": 0.477,
+     "gb": 22.5
+    },
+    {
+     "rank": 61,
+     "team": "venomenom937",
+     "record": "51-57-0",
+     "pct": 0.472,
+     "gb": 23.0
+    },
+    {
+     "rank": 62,
+     "team": "lfgsd1969",
+     "record": "50-57-1",
+     "pct": 0.468,
+     "gb": 23.5
+    },
+    {
+     "rank": 63,
+     "team": "basedsadboys49",
+     "record": "49-56-3",
+     "pct": 0.468,
+     "gb": 23.5
+    },
+    {
+     "rank": 63,
+     "team": "billthebadger",
+     "record": "49-56-3",
+     "pct": 0.468,
+     "gb": 23.5
+    },
+    {
+     "rank": 65,
+     "team": "drifterspence",
+     "record": "49-57-2",
+     "pct": 0.463,
+     "gb": 24.0
+    },
+    {
+     "rank": 66,
+     "team": "choccy_milk1",
+     "record": "49-58-1",
+     "pct": 0.458,
+     "gb": 24.5
+    },
+    {
+     "rank": 67,
+     "team": "DIMAJ",
+     "record": "49-58-1",
+     "pct": 0.458,
+     "gb": 24.5
+    },
+    {
+     "rank": 68,
+     "team": "buddycorb",
+     "record": "48-57-3",
+     "pct": 0.458,
+     "gb": 24.5
+    },
+    {
+     "rank": 69,
+     "team": "micpuc6",
+     "record": "48-58-2",
+     "pct": 0.454,
+     "gb": 25.0
+    },
+    {
+     "rank": 70,
+     "team": "beetleteam6",
+     "record": "47-57-4",
+     "pct": 0.454,
+     "gb": 25.0
+    },
+    {
+     "rank": 71,
+     "team": "Bosstrich",
+     "record": "49-59-0",
+     "pct": 0.454,
+     "gb": 25.0
+    },
+    {
+     "rank": 71,
+     "team": "nuitnuit",
+     "record": "49-59-0",
+     "pct": 0.454,
+     "gb": 25.0
+    },
+    {
+     "rank": 73,
+     "team": "Brick Squad",
+     "record": "48-59-1",
+     "pct": 0.449,
+     "gb": 25.5
+    },
+    {
+     "rank": 74,
+     "team": "amitayk",
+     "record": "46-58-4",
+     "pct": 0.444,
+     "gb": 26.0
+    },
+    {
+     "rank": 75,
+     "team": ".ditto.",
+     "record": "47-60-1",
+     "pct": 0.44,
+     "gb": 26.5
+    },
+    {
+     "rank": 75,
+     "team": "mpampis07",
+     "record": "47-60-1",
+     "pct": 0.44,
+     "gb": 26.5
+    },
+    {
+     "rank": 77,
+     "team": "jus.saiyan21",
+     "record": "45-59-4",
+     "pct": 0.435,
+     "gb": 27.0
+    },
+    {
+     "rank": 78,
+     "team": "alexbondar9133",
+     "record": "46-60-2",
+     "pct": 0.435,
+     "gb": 27.0
+    },
+    {
+     "rank": 78,
+     "team": "Bit-alquomista",
+     "record": "46-60-2",
+     "pct": 0.435,
+     "gb": 27.0
+    },
+    {
+     "rank": 78,
+     "team": "Galactic Imperators",
+     "record": "46-60-2",
+     "pct": 0.435,
+     "gb": 27.0
+    },
+    {
+     "rank": 81,
+     "team": "Wade_County",
+     "record": "46-61-1",
+     "pct": 0.431,
+     "gb": 27.5
+    },
+    {
+     "rank": 82,
+     "team": "Sword Saint",
+     "record": "46-61-1",
+     "pct": 0.431,
+     "gb": 27.5
+    },
+    {
+     "rank": 83,
+     "team": "Old No.7",
+     "record": "46-62-0",
+     "pct": 0.426,
+     "gb": 28.0
+    },
+    {
+     "rank": 84,
+     "team": "mreclectico",
+     "record": "44-61-3",
+     "pct": 0.421,
+     "gb": 28.5
+    },
+    {
+     "rank": 85,
+     "team": "oldsteph.",
+     "record": "44-62-2",
+     "pct": 0.417,
+     "gb": 29.0
+    },
+    {
+     "rank": 86,
+     "team": "jmroblesjr",
+     "record": "43-64-1",
+     "pct": 0.403,
+     "gb": 30.5
+    },
+    {
+     "rank": 87,
+     "team": "Grumpyman",
+     "record": "42-63-3",
+     "pct": 0.403,
+     "gb": 30.5
+    },
+    {
+     "rank": 88,
+     "team": "Dutch Masters",
+     "record": "43-65-0",
+     "pct": 0.398,
+     "gb": 31.0
+    },
+    {
+     "rank": 89,
+     "team": "Sepulll",
+     "record": "42-64-2",
+     "pct": 0.398,
+     "gb": 31.0
+    },
+    {
+     "rank": 90,
+     "team": "Boy Don't Lie",
+     "record": "42-65-1",
+     "pct": 0.394,
+     "gb": 31.5
+    },
+    {
+     "rank": 91,
+     "team": "dr_jones0402",
+     "record": "39-67-2",
+     "pct": 0.37,
+     "gb": 34.0
+    },
+    {
+     "rank": 92,
+     "team": "buzule1503",
+     "record": "39-68-1",
+     "pct": 0.366,
+     "gb": 34.5
+    },
+    {
+     "rank": 93,
+     "team": "mark58sydney",
+     "record": "38-69-1",
+     "pct": 0.356,
+     "gb": 35.5
+    },
+    {
+     "rank": 94,
+     "team": "gtaylor38",
+     "record": "38-69-1",
+     "pct": 0.356,
+     "gb": 35.5
+    },
+    {
+     "rank": 95,
+     "team": "Cam56",
+     "record": "37-69-2",
+     "pct": 0.352,
+     "gb": 36.0
+    },
+    {
+     "rank": 96,
+     "team": "slimetimelive7",
+     "record": "37-70-1",
+     "pct": 0.347,
+     "gb": 36.5
+    }
+   ]
+  }
+ },
+ "forecast": {
+  "hrh": {
+   "captured": "2026-12-01",
+   "punts": [
+    "PTS"
+   ],
+   "opponents": {
+    "Horses in the Back": {
+     "p_win": 0.51205
+    }
+   }
+  },
+  "jlfb": {
+   "captured": "2026-12-01",
+   "punts": [
+    "FG%",
+    "3PM"
+   ],
+   "opponents": {
+    "FantasyISO": {
+     "p_win": 0.40585
+    },
+    "unc00kedfoam": {
+     "p_win": 0.67815
+    }
+   }
+  }
+ },
+ "insights": {},
+ "report": "data/reports/brief-2026-12-05-1222.md",
+ "report_name": "brief-2026-12-05-1222.md"
+}
